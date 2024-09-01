@@ -31,3 +31,17 @@ Windows) type: `conda install c conda forge pyomo`
 Test your pyomo installation with `pyomo --version`. You should see something
 similar to the following:
 Pyomo 6.6.2 ( CPython 3.11.5 on Windows 10)
+
+# 4. Install glpk
+
+From the prompt, type: 
+`conda install c conda forge glpk`
+
+Test the glpk solver. 
+Type `glpsol --version`. You should see something like:
+GLPSOL GLPK LP/MIP Solver 5.0
+Copyright (C) 2000 2020 Free Software Foundation, Inc.
+# 5. Install Ipopt
+From the prompt type: `conda install c conda forge ipopt`
+Test the Ipopt solver. Type `ipopt version`. You should see something like:
+Ipopt 3.13.2 (x86_64 w64 mingw32), ASL(20190605)
