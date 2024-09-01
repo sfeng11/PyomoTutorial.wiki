@@ -43,5 +43,5 @@ GLPSOL GLPK LP/MIP Solver 5.0
 Copyright (C) 2000 2020 Free Software Foundation, Inc.
 # 5. Install Ipopt
 From the prompt type: `conda install c conda forge ipopt`
-Test the Ipopt solver. Type `ipopt version`. You should see something like:
+Test the Ipopt solver. Type `ipopt --version`. You should see something like:
 Ipopt 3.13.2 (x86_64 w64 mingw32), ASL(20190605)
