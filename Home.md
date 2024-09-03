@@ -9,6 +9,7 @@ https://docs.anaconda.com/anaconda/install/
 
 # 2. Create a Python virtual environment
 https://docs.anaconda.com/navigator/getting-started/#managing-environments
+
 **Make sure the environment you just created is active from now on**
 
 # 3. Test the Python installation:
