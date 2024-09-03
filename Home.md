@@ -48,5 +48,7 @@ Ipopt 3.13.2 (x86_64 w64 mingw32), ASL(20190605)
 
 # 5. (Optional)
 [Setup conda python environment in VS code](https://docs.anaconda.com/working-with-conda/ide-tutorials/vscode/)
+
 [Apply copilot student membership](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/getting-free-access-to-copilot-as-a-student-teacher-or-maintainer)
+
 [Setup copilot in VS code](https://code.visualstudio.com/docs/copilot/setup)
