@@ -30,6 +30,7 @@ From the prompt (terminal application on Mac or Anaconda Prompt on
 Windows) type: `conda install c conda forge pyomo`
 Test your pyomo installation with `pyomo --version`. You should see something
 similar to the following:
+
 Pyomo 6.6.2 ( CPython 3.11.5 on Windows 10)
 
 # 4. Install glpk
