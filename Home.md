@@ -45,3 +45,6 @@ Copyright (C) 2000 2020 Free Software Foundation, Inc.
 From the prompt type: `conda install c conda forge ipopt`
 Test the Ipopt solver. Type `ipopt --version`. You should see something like:
 Ipopt 3.13.2 (x86_64 w64 mingw32), ASL(20190605)
+
+# 5. Optional
+https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/getting-free-access-to-copilot-as-a-student-teacher-or-maintainer
