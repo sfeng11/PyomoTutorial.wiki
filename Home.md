@@ -7,7 +7,11 @@ https://www.anaconda.com/download
 Follow the installation instructions for your OS:
 https://docs.anaconda.com/anaconda/install/
 
-# 2. Test the Python installation:
+# 2. Create a Python virtual environment
+https://docs.anaconda.com/navigator/getting-started/#managing-environments
+**Make sure the environment you just created is active from now on**
+
+# 3. Test the Python installation:
 On Windows, you will access Anaconda’s Python from the “Anaconda Prompt” application. On
 the mac, you will use the terminal application. Both of these are command line interfaces that
 allow you to run Python code. Open “Anaconda Prompt” or a terminal app.
@@ -25,7 +29,7 @@ Try writing some Python code to test, e.g.,
 
 Type `exit()` if everything is working correctly.
 
-# 3. Install Pyomo:
+# 4. Install Pyomo:
 From the prompt (terminal application on Mac or Anaconda Prompt on
 Windows) type: `conda install c conda forge pyomo`
 Test your pyomo installation with `pyomo --version`. You should see something
@@ -33,7 +37,7 @@ similar to the following:
 
 Pyomo 6.6.2 ( CPython 3.11.5 on Windows 10)
 
-# 4. Install glpk
+# 5. Install glpk
 
 From the prompt, type: 
 `conda install c conda forge glpk`
@@ -47,7 +51,7 @@ From the prompt type: `conda install c conda forge ipopt`
 Test the Ipopt solver. Type `ipopt --version`. You should see something like:
 Ipopt 3.13.2 (x86_64 w64 mingw32), ASL(20190605)
 
-# 5. (Optional)
+# 6. (Optional)
 [Setup conda python environment in VS code](https://docs.anaconda.com/working-with-conda/ide-tutorials/vscode/)
 
 [Apply copilot student membership](https://docs.github.com/en/copilot/managing-copilot/managing-copilot-as-an-individual-subscriber/managing-your-copilot-subscription/getting-free-access-to-copilot-as-a-student-teacher-or-maintainer)
