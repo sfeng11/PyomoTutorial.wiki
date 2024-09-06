@@ -32,7 +32,9 @@ Type `exit()` if everything is working correctly.
 
 # 4. Install Pyomo:
 From the prompt (terminal application on Mac or Anaconda Prompt on
-Windows) type: `conda install c conda forge pyomo` if it's not working, try `pip install pyomo`
+Windows) type: `conda install c conda forge pyomo` 
+If it's not working, try `pip install pyomo`
+
 Test your pyomo installation with `pyomo --version`. You should see something
 similar to the following:
 
