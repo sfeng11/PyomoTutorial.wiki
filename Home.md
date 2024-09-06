@@ -32,7 +32,7 @@ Type `exit()` if everything is working correctly.
 
 # 4. Install Pyomo:
 From the prompt (terminal application on Mac or Anaconda Prompt on
-Windows) type: `conda install c conda forge pyomo`
+Windows) type: `conda install c conda forge pyomo` if it's not working, try `pip install pyomo`
 Test your pyomo installation with `pyomo --version`. You should see something
 similar to the following:
 
@@ -42,6 +42,7 @@ Pyomo 6.6.2 ( CPython 3.11.5 on Windows 10)
 
 From the prompt, type: 
 `conda install c conda forge glpk`
+If it's not working, try `brew install pyomo`
 
 Test the glpk solver. 
 Type `glpsol --version`. You should see something like:
