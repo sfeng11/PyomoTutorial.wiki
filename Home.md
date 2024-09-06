@@ -44,7 +44,7 @@ Pyomo 6.6.2 ( CPython 3.11.5 on Windows 10)
 
 From the prompt, type: 
 `conda install c conda forge glpk`
-If it's not working, try `brew install pyomo`
+If it's not working on Mac, try `brew install pyomo`
 
 Test the glpk solver. 
 Type `glpsol --version`. You should see something like:
